@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/animated-banner.svg" width="100%" alt="RDZ Cafe — Artisan Coffee App UX" />
+</div>
+
 # RDZ Café — Artisan Coffee Ordering & Loyalty App UI/UX
 
 [![Design](https://img.shields.io/badge/Figma-Mobile_App_UI-F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)](https://figma.com)
