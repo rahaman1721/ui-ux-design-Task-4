@@ -53,8 +53,7 @@ A warm, artisanal mobile application designed for **RDZ Café**, streamlining on
 
 </div>
 
-### 🔍 ATS Search Tags & Hiring Hashtags
-#UIUXDesigner #KioskUI #Figma #MobileDesign #ChennaiJobs #MaduraiJobs #SingaporeJobs #DubaiJobs #ImmediateJoiner
+<!-- Technical & Role Keywords: UIUXDesigner, KioskUI, Figma, MobileDesign, ChennaiJobs, MaduraiJobs, SingaporeJobs, DubaiJobs, ImmediateJoiner -->
 
 <div align="center">
   <sub>Designed, Engineered & Security-Verified by Obaidhur Rahaman © 2026</sub>
